@@ -20,13 +20,15 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+This is an app to generate color spectrums from photos, which can make us realize the concept of colors.
 
 #### Audience
-[who is this app targeting?]
+Anyone
+but for people who want to look at the world from a different view
 
 #### Experience
-[how will your users interact with this app?]
+Users can upload their favorite photos.
+Then color spectrums are generated based on the photos.
 
 [Back to top ^](#)
 
@@ -35,7 +37,8 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Main Screen
+* Upload Screen
 
 #### External services
 * [list which APIs or external services will your app use?]
