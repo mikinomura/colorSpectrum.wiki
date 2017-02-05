@@ -41,7 +41,7 @@ Then color spectrums are generated based on the photos.
 * Upload Screen
 
 #### External services
-* [list which APIs or external services will your app use?]
+* openCV
 
 #### Views, View Controllers, and other Classes
 * Views
